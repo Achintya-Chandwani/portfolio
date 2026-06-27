@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Achintya Chandwani</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/jpeg" href="main-logo.jpeg" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════
+     NAVBAR
+═══════════════════════════════════ -->
+<nav id="navbar">
+    <div class="nav-thumb">
+        <div class="avatar-logo">AC</div>
+        <p>Achintya Chandwani</p>
+    </div>
+    <div class="menu-icon" id="menuIcon">
+        <span></span><span></span><span></span>
+    </div>
+    <div class="nav-links" id="navLinks">
+        <a href="#home"         class="nav-link">Home</a>
+        <a href="#about"        class="nav-link">About</a>
+        <a href="#education"    class="nav-link">Education</a>
+        <a href="#skills"       class="nav-link">Skills</a>
+        <a href="#achievements-list" class="nav-link">Achievements</a>
+        <a href="#projects"     class="nav-link">Projects</a>
+        <a href="#resume"       class="nav-link">Resume</a>
+        <a href="#contact"      class="nav-link">Contact</a>
+    </div>
+</nav>
+
+<!-- ═══════════════════════════════════
+     HOME
+═══════════════════════════════════ -->
+<section id="home" class="home-section">
+    <canvas id="heroCanvas"></canvas>
+    <div class="aurora-follow" id="auroraFollow"></div>
+
+    <div class="hero-center">
+
+        <div class="hero-photo-wrap" data-aos="zoom-in">
+            <div class="hero-photo-blob">
+                <img src="profile-photo.jpeg" alt="Achintya Chandwani" />
+            </div>
+        </div>
+
+        <h1 class="hero-name" data-aos="fade-up" data-aos-delay="100">
+            Achintya Chandwani
+        </h1>
+
+        <div class="hero-typewriter" data-aos="fade-up" data-aos-delay="180">
+            <span class="tw-prefix">&gt;&nbsp;</span>
+            <span id="typewriterText"></span><span class="tw-cursor">_</span>
+        </div>
+
+        <p class="hero-bio" data-aos="fade-up" data-aos-delay="260">
+            B.Tech CSE student at DAU with a passion for algorithmic problem solving,
+            competitive programming, and building clean user experiences.
+        </p>
+
+        <div class="hero-cta" data-aos="fade-up" data-aos-delay="320">
+            <a href="Achintya_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                View Resume
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#projects" class="btn-ghost">Projects</a>
+        </div>
+
+        <div class="hero-socials" data-aos="fade-up" data-aos-delay="380">
+            <a href="https://mail.google.com/mail/?view=cm&to=chandwaniachintya@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email" class="social-pill">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/achintya-chandwani" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-pill">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="https://github.com/Achintya-Chandwani" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-pill">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+            </a>
+            <a href="https://codeforces.com/profile/Achintya25" target="_blank" rel="noopener noreferrer" aria-label="Codeforces" class="social-pill">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 7.5A1.5 1.5 0 0 1 6 9v10.5A1.5 1.5 0 0 1 4.5 21h-3A1.5 1.5 0 0 1 0 19.5V9A1.5 1.5 0 0 1 1.5 7.5h3zm9-4.5A1.5 1.5 0 0 1 15 4.5v15A1.5 1.5 0 0 1 13.5 21h-3A1.5 1.5 0 0 1 9 19.5v-15A1.5 1.5 0 0 1 10.5 3h3zm9 7.5A1.5 1.5 0 0 1 24 12v7.5A1.5 1.5 0 0 1 22.5 21h-3A1.5 1.5 0 0 1 18 19.5V12a1.5 1.5 0 0 1 1.5-1.5h3z"/></svg>
+            </a>
+            <a href="https://www.codechef.com/users/achintya_25" target="_blank" rel="noopener noreferrer" aria-label="CodeChef" class="social-pill">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <text x="2" y="17" font-family="Arial" font-weight="900" font-size="13">CC</text>
+            </svg>
+            </a>
+            <a href="https://leetcode.com/u/Achintya_25/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode" class="social-pill">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/>
+            </svg>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     ABOUT
+═══════════════════════════════════ -->
+<section id="about">
+    <div class="section-container">
+        <div class="section-title" data-aos="fade-down">
+            <h1><span class="sec-num">01.</span> About Me</h1>
+            <div class="line"></div>
+        </div>
+        <div class="about-content" data-aos="fade-up">
+            <p class="about-p">
+                Hi! I'm <strong>Achintya Chandwani</strong>, a B.Tech Computer Science student at
+                Dhirubhai Ambani University (DAU), Gandhinagar. I'm deeply passionate about
+                competitive programming, data structures &amp; algorithms, and crafting clean,
+                performant user interfaces.
+            </p>
+            <p class="about-p">
+                I love turning complex problems into elegant solutions — whether that's
+                optimising an algorithm for a competitive programming contest or architecting
+                a smooth frontend experience.
+            </p>
+            <div class="about-tags">
+                <span class="about-tag">Competitive Programming</span>
+                <span class="about-tag">DSA</span>
+                <span class="about-tag">Frontend Dev</span>
+                <span class="about-tag">C / C++</span>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     EDUCATION
+═══════════════════════════════════ -->
+<section id="education">
+    <div class="section-container">
+        <div class="section-title" data-aos="fade-down">
+            <h1><span class="sec-num">02.</span> Education</h1>
+            <div class="line"></div>
+        </div>
+
+        <div class="edu-list">
+
+            <div class="edu-row" data-aos="fade-up" data-aos-delay="0">
+                <div class="edu-date">2024 — 2028</div>
+                <div class="edu-details">
+                    <div class="edu-icon"><img src="dau-logo.png" alt="DAU Logo" /></div>
+                    <div class="edu-header">
+                        <h3>Dhirubhai Ambani University (DAU)</h3>
+                        <span class="edu-location">Gandhinagar, Gujarat</span>
+                    </div>
+                    <h4>B.Tech — Computer Science</h4>
+                    <p><span class="edu-score">CPI: 8.04 / 10</span></p>
+                </div>
+            </div>
+
+            <div class="edu-row" data-aos="fade-up" data-aos-delay="120">
+                <div class="edu-date">2024</div>
+                <div class="edu-details">
+                    <div class="edu-icon"><img src="mg-logo.png" alt="Mahatma Gandhi School Logo" /></div>
+                    <div class="edu-header">
+                        <h3>Mahatma Gandhi High School</h3>
+                        <span class="edu-location">Ahmedabad, Gujarat</span>
+                    </div>
+                    <h4>Class 12th (HSC)</h4>
+                    <p><span class="edu-score">Score: 96 Percentile</span></p>
+                </div>
+            </div>
+
+            <div class="edu-row" data-aos="fade-up" data-aos-delay="240">
+                <div class="edu-date">2022</div>
+                <div class="edu-details">
+                    <div class="edu-icon"><img src="xavier-logo.png" alt="St. Xavier's School Logo" /></div>
+                    <div class="edu-header">
+                        <h3>St. Xavier's High School</h3>
+                        <span class="edu-location">Hansol, Ahmedabad</span>
+                    </div>
+                    <h4>Class 10th (SSC)</h4>
+                    <p><span class="edu-score">Score: 98.89 Percentile</span></p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     SKILLS + ACHIEVEMENTS
+═══════════════════════════════════ -->
+<section>
+    <div class="ach-container">
+
+        <!-- SKILLS -->
+        <div id="skills" class="section-title" data-aos="fade-down">
+            <h1><span class="sec-num">03.</span> Technical Skills</h1>
+            <div class="line"></div>
+        </div>
+
+        <div class="skills-badge-container" data-aos="fade-up">
+
+            <!-- Row 1: Languages + Databases -->
+            <div class="skills-row">
+                <div class="skill-category">
+                    <div class="skill-cat-header">
+                        <div class="skill-cat-icon">⚡</div>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="badge-list">
+                        <span class="skill-badge">C</span>
+                        <span class="skill-badge">C++</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-cat-header">
+                        <div class="skill-cat-icon">🗄️</div>
+                        <h3>Databases</h3>
+                    </div>
+                    <div class="badge-list">
+                        <span class="skill-badge">SQL</span>
+                        <span class="skill-badge">PostgreSQL</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 2: Developer Tools + Core Subjects -->
+            <div class="skills-row">
+                <div class="skill-category">
+                    <div class="skill-cat-header">
+                        <div class="skill-cat-icon">🛠️</div>
+                        <h3>Developer Tools</h3>
+                    </div>
+                    <div class="badge-list">
+                        <span class="skill-badge">VS Code</span>
+                        <span class="skill-badge">pgAdmin</span>
+                        <span class="skill-badge">Git</span>
+                        <span class="skill-badge">GitHub</span>
+                        <span class="skill-badge">Ubuntu</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-cat-header">
+                        <div class="skill-cat-icon">🧠</div>
+                        <h3>Core Subjects</h3>
+                    </div>
+                    <div class="badge-list">
+                        <span class="skill-badge">Data Structures</span>
+                        <span class="skill-badge">Design &amp; Analysis of Algorithms</span>
+                        <span class="skill-badge">OOPs</span>
+                        <span class="skill-badge">DBMS</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 3: Areas of Interest (full width) -->
+            <div class="skill-category">
+                <div class="skill-cat-header">
+                    <div class="skill-cat-icon">🎯</div>
+                    <h3>Areas of Interest</h3>
+                </div>
+                <div class="badge-list">
+                    <span class="skill-badge">Competitive Programming</span>
+                    <span class="skill-badge">Frontend Development</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ACHIEVEMENTS -->
+        <div id="achievements-list" class="section-title mt-100" data-aos="fade-down">
+            <h1><span class="sec-num">04.</span> Achievements</h1>
+            <div class="line"></div>
+        </div>
+
+        <div class="achievs-grid">
+
+            <a href="https://codeforces.com/profile/Achintya-Chandwani" target="_blank" rel="noopener noreferrer" class="ach-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="ach-header">
+                    <div class="ach-header-top">
+                        <h3>Codeforces</h3>
+                        <span class="ach-badge">Pupil</span>
+                    </div>
+                </div>
+                <p class="ach-stat">Max Rating: 1259</p>
+                <p class="ach-sub">400+ Problems Solved</p>
+                <div class="ach-link">View Profile &rarr;</div>
+            </a>
+
+            <a href="https://www.codechef.com/users/achintya_25" target="_blank" rel="noopener noreferrer" class="ach-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="ach-header">
+                    <div class="ach-header-top">
+                        <h3>CodeChef</h3>
+                        <span class="ach-badge">2-Star</span>
+                    </div>
+                </div>
+                <p class="ach-stat">Max Rating: 1445</p>
+                <p class="ach-sub">CP and DSA Participant</p>
+                <div class="ach-link">View Profile &rarr;</div>
+            </a>
+
+            <a href="https://leetcode.com/u/Achintya25/" target="_blank" rel="noopener noreferrer" class="ach-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="ach-header">
+                    <div class="ach-header-top">
+                        <h3>LeetCode</h3>
+                        <span class="ach-badge">Active</span>
+                    </div>
+                </div>
+                <p class="ach-stat">Max Rating: 1700</p>
+                <p class="ach-sub">500+ Problems Solved</p>
+                <div class="ach-link">View Profile &rarr;</div>
+            </a>
+
+            <a href="https://codolio.com/profile/Achintya25" target="_blank" rel="noopener noreferrer" class="ach-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="ach-header">
+                    <div class="ach-header-top">
+                        <h3>Codolio</h3>
+                        <span class="ach-badge">1200+ Solved</span>
+                    </div>
+                </div>
+                <p class="ach-stat">Overall Solved: 1200+</p>
+                <p class="ach-sub">All Coding Profiles Tracked</p>
+                <div class="ach-link">View Profile &rarr;</div>
+            </a>
+
+            <div class="ach-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="ach-header">
+                    <div class="ach-header-top">
+                        <h3>JEE Main 2024</h3>
+                        <span class="ach-badge">National</span>
+                    </div>
+                </div>
+                <p class="ach-stat">99.23 Percentile</p>
+                <p class="ach-sub">Top 1% out of 1.5 million+ candidates</p>
+                <div class="ach-link">Academic Excellence</div>
+            </div>
+
+            <div class="ach-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="ach-header">
+                    <div class="ach-header-top">
+                        <h3>Perfect GPA</h3>
+                        <span class="ach-badge">10 / 10</span>
+                    </div>
+                </div>
+                <p class="ach-stat">Data Structures &amp; Lab</p>
+                <p class="ach-sub">Achieved 10/10 GPA in multiple core subjects</p>
+                <div class="ach-link">Curriculum Topper</div>
+            </div>
+
+            <div class="ach-card" data-aos="fade-up" data-aos-delay="600">
+                <div class="ach-header">
+                    <div class="ach-header-top">
+                        <h3>Smart India Hackathon</h3>
+                        <span class="ach-badge">SIH</span>
+                    </div>
+                </div>
+                <p class="ach-stat">SIH Qualified</p>
+                <p class="ach-sub">Qualified for internal hackathon in 1st &amp; 2nd year</p>
+                <div class="ach-link">Team Player</div>
+            </div>
+
+            <div class="ach-card" data-aos="fade-up" data-aos-delay="700">
+                <div class="ach-header">
+                    <div class="ach-header-top">
+                        <h3>Cybage Scholarship</h3>
+                        <span class="ach-badge">Scholarship</span>
+                    </div>
+                </div>
+                <p class="ach-stat">Khushboo Scholar</p>
+                <p class="ach-sub">Awarded for outstanding academic performance &amp; communication</p>
+                <div class="ach-link">Award Winner</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     PROJECTS
+═══════════════════════════════════ -->
+<section id="projects">
+    <div class="section-container">
+        <div class="section-title" data-aos="fade-down">
+            <h1><span class="sec-num">05.</span> Projects</h1>
+            <div class="line"></div>
+        </div>
+
+        <div class="projects-grid">
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="project-header">
+                    <span class="project-num">01</span>
+                    <div class="project-icon">🌐</div>
+                </div>
+                <div class="project-body">
+                    <h3>Portfolio Website &amp; EduHub</h3>
+                    <p>A fully responsive personal portfolio and an online teaching platform (EduHub) with structured course layouts — built entirely in vanilla HTML, CSS, and JavaScript.</p>
+                </div>
+                <ul class="project-stack">
+                    <li>HTML</li><li>CSS</li><li>JavaScript</li>
+                </ul>
+                <div class="project-footer">
+                    <a href="https://github.com/Achintya-Chandwani" target="_blank" rel="noopener noreferrer" class="project-link">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+                        GitHub
+                    </a>
+                </div>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="project-header">
+                    <span class="project-num">02</span>
+                    <div class="project-icon">🐍</div>
+                </div>
+                <div class="project-body">
+                    <h3>Snake++ — Terminal Snake Game</h3>
+                    <p>Cross-platform C++ terminal Snake game using OOP. Features difficulty levels, obstacles, special fruits, high-score tracking, and pause/resume functionality.</p>
+                </div>
+                <ul class="project-stack">
+                    <li>C++</li><li>STL</li><li>OOPs</li>
+                </ul>
+                <div class="project-footer">
+                    <a href="https://github.com/Achintya-Chandwani/snake-game" target="_blank" rel="noopener noreferrer" class="project-link">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+                        GitHub
+                    </a>
+                </div>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="project-header">
+                    <span class="project-num">03</span>
+                    <div class="project-icon">💊</div>
+                </div>
+                <div class="project-body">
+                    <h3>Pharmacy Store Database</h3>
+                    <p>Normalized relational database for pharmacy management — inventory, billing, suppliers, and prescriptions. Complex SQL queries, triggers, and transactions via PostgreSQL.</p>
+                </div>
+                <ul class="project-stack">
+                    <li>SQL</li><li>PostgreSQL</li><li>pgAdmin</li><li>DBMS</li>
+                </ul>
+                <div class="project-footer">
+                    <a href="https://github.com/Achintya-Chandwani" target="_blank" rel="noopener noreferrer" class="project-link">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+                        GitHub
+                    </a>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     RESUME
+═══════════════════════════════════ -->
+<section id="resume">
+    <div class="section-container resume-container">
+        <div class="section-title" data-aos="fade-down">
+            <h1><span class="sec-num">06.</span> Resume</h1>
+            <div class="line"></div>
+        </div>
+
+        <div class="resume-split" data-aos="fade-up">
+
+            <div class="resume-left">
+                <span class="resume-label">// my resume</span>
+                <h2>Want to know<br>more about <span>my work?</span></h2>
+                <p>My resume covers everything — competitive programming achievements, academic records, projects, and technical skills, all in one place.</p>
+                <ul class="resume-highlights">
+                    <li>B.Tech CSE @ DAU — CPI 8.04</li>
+                    <li>99.23 Percentile in JEE Main 2024</li>
+                    <li>1200+ Problems Solved across platforms</li>
+                    <li>Projects in C++, SQL &amp; Web Dev</li>
+                </ul>
+            </div>
+
+            <div class="resume-right">
+                <span class="resume-right-label">// get a copy</span>
+                <div class="resume-actions">
+                    <a href="Achintya_Resume.pdf" target="_blank" rel="noopener noreferrer" class="resume-btn outline">
+                        <span>Open in browser</span>
+                        <span class="btn-arrow">↗</span>
+                    </a>
+                    <a href="Achintya_Resume.pdf" download="Achintya_Resume.pdf" class="resume-btn solid">
+                        <span>Download PDF</span>
+                        <span class="btn-arrow">↓</span>
+                    </a>
+                </div>
+                <p class="resume-note">Last updated — 2024</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     CONTACT
+═══════════════════════════════════ -->
+<section id="contact">
+    <div class="section-container">
+        <div class="section-title" data-aos="fade-down">
+            <h1><span class="sec-num">07.</span> Get In Touch</h1>
+            <div class="line"></div>
+        </div>
+
+        <div class="contact-wrapper">
+
+            <div class="contact-info" data-aos="fade-right">
+                <h2>Let's connect</h2>
+                <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.</p>
+
+                <div class="contact-items">
+                    <a href="mailto:chandwaniachintya@gmail.com" class="info-item">
+                        <div class="info-icon">✉️</div>
+                        <div class="info-text">
+                            <span class="info-label">Email</span>
+                            <span class="info-value">chandwaniachintya@gmail.com</span>
+                        </div>
+                    </a>
+                    <a href="tel:+91XXXXXXXXXX" class="info-item">
+                        <div class="info-icon">📱</div>
+                        <div class="info-text">
+                            <span class="info-label">Phone</span>
+                            <span class="info-value">+91 83205 42461</span>
+                        </div>
+                    </a>
+                    <a href="https://www.linkedin.com/in/achintya-chandwani" target="_blank" rel="noopener noreferrer" class="info-item">
+                        <div class="info-icon">💼</div>
+                        <div class="info-text">
+                            <span class="info-label">LinkedIn</span>
+                            <span class="info-value">achintya-chandwani</span>
+                        </div>
+                    </a>
+                    <a href="https://github.com/Achintya-Chandwani" target="_blank" rel="noopener noreferrer" class="info-item">
+                        <div class="info-icon">🐙</div>
+                        <div class="info-text">
+                            <span class="info-label">GitHub</span>
+                            <span class="info-value">Achintya-Chandwani</span>
+                        </div>
+                    </a>
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-text">
+                            <span class="info-label">Location</span>
+                            <span class="info-value">Gandhinagar, Gujarat, India</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="contact-socials-label">Find me on</p>
+                <div class="contact-social-links">
+                    <a href="mailto:chandwaniachintya@gmail.com" class="contact-social-btn">Email Me</a>
+                    <a href="https://www.linkedin.com/in/achintya-chandwani" target="_blank" rel="noopener noreferrer" class="contact-social-btn">LinkedIn</a>
+                    <a href="https://github.com/Achintya-Chandwani" target="_blank" rel="noopener noreferrer" class="contact-social-btn">GitHub</a>
+                    <a href="https://codeforces.com/profile/Achintya25" target="_blank" rel="noopener noreferrer" class="contact-social-btn">Codeforces</a>
+                    <a href="https://leetcode.com/u/Achintya25/" target="_blank" rel="noopener noreferrer" class="contact-social-btn">LeetCode</a>
+                </div>
+            </div>
+
+            <div class="contact-form-wrap" data-aos="fade-left">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="from_name">Name</label>
+                        <input type="text" id="from_name" name="from_name" placeholder="John Doe" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="from_email">Email</label>
+                        <input type="email" id="from_email" name="from_email" placeholder="john@example.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Project Collaboration" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="send-btn" id="sendBtn">Send Message →</button>
+                    <p id="formStatus" class="form-status"></p>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     FOOTER
+═══════════════════════════════════ -->
+<footer class="footer">
+    <p>Designed &amp; Built by <span>Achintya Chandwani</span></p>
+    <p class="footer-sub">© 2024 — All rights reserved</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
